@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+
+# Database
+epiguard.db
+*.db
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Dataset
+ai-engine/datasets/
+
+# OS
+.DS_Store
+Thumbs.db

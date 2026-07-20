@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #0B1220;
+  font-family: 'Inter', ui-sans-serif, system-ui;
+}
+
+@keyframes pulse-line {
+  0% { stroke-dashoffset: 1000; }
+  100% { stroke-dashoffset: 0; }
+}
+
+.ecg-path {
+  stroke-dasharray: 1000;
+  animation: pulse-line 3.5s linear infinite;
+}
